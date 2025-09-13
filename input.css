@@ -1,3 +1,7 @@
+body{
+    background-color: black;
+}
+
 .circle{
     height: 24px;
     width: 24px;

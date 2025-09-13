@@ -4,29 +4,28 @@ const coords = { x: 0, y: 0 };
 const circles = document.querySelectorAll('.circle');
 
 const colors = [
-  "#ffb56b",
-  "#fdaf69",
-  "#f89d63",
-  "#f59761",
-  "#ef865e",
-  "#ec805d",
-  "#e36e5c",
-  "#df685c",
-  "#d5585c",
-  "#d1525c",
-  "#c5415d",
-  "#c03b5d",
-  "#b22c5e",
-  "#ac265e",
-  "#9c155f",
-  "#950f5f",
-  "#830060",
-  "#7c0060",
-  "#680060",
-  "#60005f",
-  "#48005f",
-  "#3d005e"
+  "#e0f7fa", // very light cyan
+  "#b3e5fc",
+  "#81d4fa",
+  "#4fc3f7",
+  "#29b6f6",
+  "#03a9f4", // bright blue
+  "#039be5",
+  "#0288d1",
+  "#26c6da", // teal-ish cyan
+  "#4dd0e1",
+  "#80deea",
+  "#b2ebf2",
+  "#bbdefb", // pale sky blue
+  "#90caf9",
+  "#64b5f6",
+  "#42a5f5",
+  "#5c6bc0", // soft violet-blue
+  "#7986cb",
+  "#9fa8da",
+  "#c5cae9"  // light lavender
 ];
+
 
 
 circles.forEach((circle, index) => {
@@ -66,8 +65,8 @@ function animateCircles() {
 
         const nextCircle = circles[index + 1] || circles[0];
         //makes the circles follow each other
-        x += (nextCircle.x - x) * 0.3;
-        y += (nextCircle.y - y) * 0.3;
+        x += (nextCircle.x - x) * 0.2;
+        y += (nextCircle.y - y) * 0.2;
     })
 
     // This is the engine. It tells the browser: “run animateCircles again on the next screen refresh (~60 times per sec or framers per sec).”
